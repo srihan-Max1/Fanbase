@@ -1,0 +1,35 @@
+
+.character-card {
+  background: #30343b;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.character-card:hover {
+  transform: translateY(-5px);
+}
+
+.character-card a {
+  color: white;
+  text-decoration: none;
+}
+
+.character-card img {
+  display: block;
+  width: 100%;
+}
+
+.character-info {
+  padding: 16px;
+}
+
+.character-info h2 {
+  margin-bottom: 8px;
+  color: #97ce4c;
+  font-size: 20px;
+}
+
+.character-info p {
+  color: #ccc;
+}
