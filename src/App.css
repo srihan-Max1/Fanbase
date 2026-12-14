@@ -180,3 +180,45 @@
     font-size: 26px;
   }
 }
+
+.not-found {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.not-found h1 {
+  font-size: 100px;
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+.not-found h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.not-found p {
+  color: var(--text-muted);
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.back-home {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--primary);
+  color: #17191f;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.back-home:hover {
+  background: var(--primary-hover);
+}
