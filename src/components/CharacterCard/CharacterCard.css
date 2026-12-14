@@ -1,35 +1,41 @@
 
 .character-card {
-  background: #30343b;
-  border-radius: 12px;
   overflow: hidden;
-  transition: transform 0.2s;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  transition: transform 0.25s, border-color 0.25s;
 }
 
 .character-card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-6px);
+  border-color: var(--primary);
 }
 
 .character-card a {
-  color: white;
+  display: block;
+  color: var(--text);
   text-decoration: none;
 }
 
 .character-card img {
   display: block;
   width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
 }
 
 .character-info {
-  padding: 16px;
+  padding: 17px;
 }
 
 .character-info h2 {
-  margin-bottom: 8px;
-  color: #97ce4c;
-  font-size: 20px;
+  color: var(--primary);
+  font-size: 19px;
+  margin-bottom: 9px;
 }
 
 .character-info p {
-  color: #ccc;
+  color: var(--text-muted);
+  font-size: 14px;
 }
